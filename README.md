@@ -1,7 +1,7 @@
 # NYC Taxi Trip Analysis
 
 This project analyzes NYC Yellow Taxi trip data to demonstrate **data cleaning, exploratory analysis, feature engineering, and business insights**.  
-It highlights the ability to work with messy real‑world data, engineer meaningful features, and communicate findings in a recruiter‑ready format.
+It highlights the ability to work with messy real‑world data, engineer meaningful features, and communicate findings clearly.
 
 ---
 
